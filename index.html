@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LAKSHITA— Web Developer & UI/UX Designer Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">
+    <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect x="3" y="8" width="22" height="4" rx="1" fill="#C97B2A"/>
+      <rect x="7" y="12" width="14" height="10" rx="1" fill="#1C1A17"/>
+      <rect x="12" y="4" width="4" height="6" rx="1" fill="#C97B2A"/>
+      <circle cx="14" cy="7" r="2" fill="#E8963F"/>
+    </svg>
+    LAKSHITA
+  </a>
+  <ul class="nav-links">
+    <li><a href="#projects">Work</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#quiz">Quote</a></li>
+  </ul>
+  <button class="nav-cta" onclick="document.getElementById('quiz').scrollIntoView({behavior:'smooth'})">Get a Quote →</button>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-badge"><span class="dot"></span> FRESHER · WEB DEVELOPER · 2ND YEAR ENGINEERING</div>
+  <p class="hero-eyebrow">LAKSHITA JAIN PORTFOLIO</p>
+  <h1 style="min-height:3.2em">
+    <span id="line1"></span><span class="cursor" id="c1">|</span><br>
+    <span id="line2"></span><span class="cursor" id="c2">|</span><br>
+    <span class="underline-amber" id="line3"></span><span class="cursor" id="c3">|</span>
+  </h1>
+  <p class="hero-sub">Looking to collaborate or build something new? Answer 2 quick questions to see how my skills can bring your ideas to life.</p>
+  <div class="hero-actions">
+    <a href="#quiz" class="btn-primary">Plan Your Project →</a>
+    <a href="#projects" class="btn-ghost">Browse the Work</a>
+  </div>
+</section>
+
+<!-- ABOUT / SPOTLIGHT -->
+<section class="spotlight section" id="about">
+  <div class="container">
+    <div class="section-label">CREATOR SPOTLIGHT</div>
+    <div class="spotlight-grid">
+      <div class="spotlight-image">
+        <div class="img-wrapper">
+          <img src="myphoto.jpeg" alt="Lakshita Jain" style="width:100%; height:100%; object-fit:cover; aspect-ratio:4/5; min-height:400px; display:block;">
+          <div class="img-caption">LAKSHITA — ENGINEERING STUDENT & DEVELOPER</div>
+        </div>
+      </div>
+      <div class="spotlight-content">
+        <div class="spotlight-quote">
+          <blockquote>"As a second-year engineering student, I've realized that the best way to learn is by building. I'm passionate about exploring web technologies and turning raw ideas into functional, interactive experiences."</blockquote>
+          <cite>— My journey as a fresher developer</cite>
+        </div>
+        <h2>I am Lakshita Jain</h2>
+        <p class="spotlight-bio">Currently navigating my second year of engineering, I am an enthusiastic fresher diving deep into the world of web development. My focus is on learning through hands-on practice, tackling real-world problems, and constantly expanding my technical skill set.<br><br>Whether it's building interactive frontends, exploring backend architecture, or refining UI designs, I'm eager to absorb knowledge and contribute to meaningful projects.</p>
+        <div class="stats-grid">
+          <div class="stat-card"><div class="num">2nd</div><div class="label">Year Engineering</div></div>
+          <div class="stat-card"><div class="num">4+</div><div class="label">Major Projects</div></div>
+          <div class="stat-card"><div class="num">100%</div><div class="label">Eager to Learn</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS — BY SKILL -->
+<section class="section" id="projects" style="background:var(--cream-dark);padding-top:5rem;padding-bottom:5rem">
+  <div class="container">
+    <div class="projects-header">
+      <div>
+        <div class="section-label">WORK</div>
+        <h2 style="font-family:'Playfair Display',serif;font-size:2.6rem;font-weight:700">By Skill, Not Date</h2>
+        <p class="sub">Study in order. Progress guaranteed.</p>
+      </div>
+      <a href="https://github.com/Lakshita1807" class="projects-link" target="_blank" rel="noopener noreferrer">All projects on GitHub →</a>
+    </div>
+    <div class="projects-grid">
+      <!-- Featured Project 1: DemocraSee -->
+      <div class="project-card featured">
+        <div class="project-thumb">
+          <img src="DemocraSee.png" alt="DemocraSee App">
+          <div class="duration">FULL STACK</div>
+        </div>
+        <div class="project-meta">
+          <span class="project-tag">AI ELECTION ASSISTANT</span>
+          <div class="project-title">DemocraSee: Smart Election Assistant</div>
+          <div class="project-desc">An interactive, AI-powered web application that educates users on election processes, voter registration, and timelines. Deployed on Google Cloud Run.</div>
+          <div class="project-views">ES6 Modules · Vite · Gemini API · GCP</div>
+        </div>
+      </div>
+      <!-- Card 2: Event Ease -->
+      <div class="project-card">
+        <div class="project-thumb">
+          <img src="Event Ease.png" alt="Event Ease App">
+          <div class="duration">WEB APP</div>
+        </div>
+        <div class="project-meta">
+          <span class="project-tag">EVENT MANAGEMENT</span>
+          <div class="project-title">Event Ease</div>
+          <div class="project-desc">A streamlined platform for planning, tracking, and managing events effortlessly from start to finish.</div>
+          <div class="project-views">Frontend · Interactive UI</div>
+        </div>
+      </div>
+      <!-- Featured Project 3: Petalicious -->
+      <div class="project-card featured">
+        <div class="project-thumb">
+          <img src="petalicious.png" alt="Petalicious Branding">
+          <div class="duration">BRAND & E-COMMERCE</div>
+        </div>
+        <div class="project-meta">
+          <span class="project-tag">E-COMMERCE UI/UX</span>
+          <div class="project-title">Petalicious: Fresh Flowers Delivered</div>
+          <div class="project-desc">A beautiful, modern e-commerce platform for a floral brand. Features a custom bouquet builder, smooth animations, and premium typographic hierarchy.</div>
+          <div class="project-views">Frontend Design · UI/UX · Web Aesthetics</div>
+        </div>
+      </div>
+      <!-- Card 4: Local Train Tracker -->
+      <div class="project-card">
+        <div class="project-thumb">
+          <img src="train tacker.jpeg" alt="Local Train Tracker App">
+          <div class="duration">UTILITY</div>
+        </div>
+        <div class="project-meta">
+          <span class="project-tag">REAL-TIME DATA</span>
+          <div class="project-title">Local Train Tracker System</div>
+          <div class="project-desc">A practical utility application to help commuters track local train schedules and status in real-time.</div>
+          <div class="project-views">Web Development · API Integration</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SETUP / ABOUT MY WORKSPACE -->
+<section class="setup" id="workspace">
+  <div class="container">
+    <div class="section-label" style="color:var(--amber)">MY PROCESS</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start;margin-top:1rem;margin-bottom:3rem">
+      <div class="setup-header">
+        <h2>Remote, Agile,<br>& Always Learning</h2>
+        <p>As a second-year engineering student, my workspace isn't tied to a single desk. I work remotely, adapting my environment to my projects. It's not about a fancy setup; it's about focus, dedication, and shipping quality work.</p>
+      </div>
+      <div style="color:rgba(255,255,255,0.5);font-size:0.88rem;line-height:1.8;padding-top:1rem">
+        I thrive in flexible, remote environments that push me to manage my time efficiently and communicate effectively. Whether collaborating with others online or building full-stack apps independently, my process relies on continuous learning, structured problem-solving, and a drive to build from anywhere.
+      </div>
+    </div>
+    <div class="setup-cards">
+      <div class="setup-card">
+        <div class="setup-card-label">CREATIVE & DESIGN</div>
+        <h3>UI/UX & Multimedia</h3>
+        <p>Crafting intuitive user experiences and striking visuals. Proficient in UI & UX Design, Canva, Adobe Photoshop, After Effects, and Premiere Pro to bring ideas to life.</p>
+      </div>
+      <div class="setup-card">
+        <div class="setup-card-label">CORE DEVELOPMENT</div>
+        <h3>Full-Stack Engineering</h3>
+        <p>Building responsive web apps and robust logic. Skilled in HTML, CSS, JavaScript, React, and Node.js for the web, alongside Python, C#, and C Programming for core logic.</p>
+      </div>
+      <div class="setup-card">
+        <div class="setup-card-label">TOOLS & ANALYTICS</div>
+        <h3>Data & Deployment</h3>
+        <p>Ensuring smooth deployments and insightful data. Experienced with Docker, Git, REST APIs, Pandas, and Tableau to bridge the gap between development and analysis.</p>
+      </div>
+    </div>
+    <div class="setup-cta-bar">
+      <span>Ready to start building? Get an instant proposal roadmap.</span>
+      <button class="nav-cta" onclick="document.getElementById('quiz').scrollIntoView({behavior:'smooth'})">Get a Quote →</button>
+    </div>
+  </div>
+</section>
+
+<!-- QUIZ -->
+<section class="quiz-section" id="quiz">
+  <div class="container">
+    <div class="section-label" style="justify-content:center">PROJECT PLANNER</div>
+    <div class="quiz-title">Tell Us About Your Project</div>
+    <p class="quiz-desc">Answer 2 questions to get an instant scope proposal.</p>
+    <div class="quiz-wrapper">
+      <div class="quiz-box" id="quiz-box">
+        <div class="quiz-progress-bar" id="quiz-bar" style="width:0%"></div>
+        <div id="quiz-content"></div>
+        <button class="quiz-next" id="quiz-next-btn">Next Question →</button>
+      </div>
+      <div class="quiz-result" id="quiz-result">
+        <div class="result-tag" id="result-tag"></div>
+        <h3 id="result-title"></h3>
+        <p id="result-desc"></p>
+        <button class="quiz-restart" onclick="startQuiz()">← Resubmit requirements</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+  <footer>
+    <p>LAKSHITA — Web Developer & Engineering Student · <a
+        href="https://github.com/Lakshita1807" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://www.linkedin.com/in/lakshita-jain-505172327/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
+    <p style="margin-top:0.5rem;font-size:0.75rem">Built with intention. Every pixel a decision.</p>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
