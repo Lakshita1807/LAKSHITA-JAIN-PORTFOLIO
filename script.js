@@ -168,3 +168,27 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }, 600); // Wait for the fade up animation before typing
 });
+
+// --- MOBILE MENU TOGGLE ---
+document.addEventListener("DOMContentLoaded", () => {
+  const navToggle = document.getElementById("nav-toggle");
+  const navLinks = document.getElementById("nav-links");
+  const links = document.querySelectorAll(".nav-links a, .nav-links button");
+
+  if (navToggle && navLinks) {
+    navToggle.addEventListener("click", () => {
+      navToggle.classList.toggle("active");
+      navLinks.classList.toggle("active");
+      document.body.classList.toggle("menu-open"); // Prevent scrolling when menu is open
+    });
+
+    // Close menu when clicking a link or CTA button
+    links.forEach(link => {
+      link.addEventListener("click", () => {
+        navToggle.classList.remove("active");
+        navLinks.classList.remove("active");
+        document.body.classList.remove("menu-open");
+      });
+    });
+  }
+});
